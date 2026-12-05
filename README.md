@@ -1,4 +1,4 @@
-eatures
+                                    Features
 Six-state Moore FSM with 3-bit binary state encoding
 Asynchronous, active-high reset
 Separate sequential, next-state and output logic blocks (synthesis-friendly coding style)
